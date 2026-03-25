@@ -1,0 +1,147 @@
+/* Sentinel Browser Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1e1e1e;
+    color: #ffffff;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    background-color: #2d2d2d;
+    border-bottom: 1px solid #404040;
+    height: 50px;
+}
+
+.nav-left {
+    display: flex;
+    gap: 8px;
+    margin-right: 16px;
+}
+
+.nav-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.nav-btn:hover {
+    background-color: #404040;
+}
+
+.url-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    margin: 0 16px;
+}
+
+.security-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+.security-indicator.safe {
+    background-color: #28a745;
+}
+
+.security-indicator.medium {
+    background-color: #ffc107;
+    color: #000000;
+}
+
+.security-indicator.dangerous {
+    background-color: #dc3545;
+}
+
+.url-input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #555;
+    border-radius: 4px 0 0 4px;
+    background-color: #3a3a3a;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.url-input:focus {
+    outline: none;
+    border-color: #007acc;
+}
+
+.go-btn {
+    padding: 8px 16px;
+    background-color: #007acc;
+    color: #ffffff;
+    border: 1px solid #007acc;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.go-btn:hover {
+    background-color: #0056b3;
+}
+
+.nav-right {
+    margin-left: 16px;
+}
+
+.security-score {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+.browser-container {
+    flex: 1;
+    position: relative;
+}
+
+.webview {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 8px;
+    }
+
+    .url-container {
+        order: 3;
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .nav-right {
+        order: 2;
+        margin-left: auto;
+    }
+}
